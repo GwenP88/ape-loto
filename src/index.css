@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: block;
+}
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --color-nuit: #041728;
+  --color-marine: #09283d;
+  --color-turquoise: #00ede4;
+  --color-citron: #ceff00;
+  --color-jaune: #ffde00;
+}
+
+body {
+  background: #041728;
+  color: #fff;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+/* Gestion : le formulaire grandit avec l'écran pour occuper la hauteur de l'affiche. */
+@media (min-width: 1024px) {
+  html.gestion {
+    font-size: clamp(16px, min(2.5dvh, 1.1vw), 26px);
+  }
+}
